@@ -8,7 +8,7 @@ For this reason, I am looking into how I can serialize matcher processing for ca
 
 ## Dictionaries
 
-There is a notion of "reference" dictionaries and "gameplay" dictionaries (terminology subject to change). All you need to know is that reference dictionaries provide words to be understood during guessing. Gameplay dicts do this as well, but also are the only dictionaries from which a "word" can be randomly chosen.
+There is a notion of "reference" dictionaries and "gameplay" dictionaries (terminology subject to change). All you need to know is that reference dictionaries provide words to be understood during guessing. Gameplay dicts do this as well, but also are the only dictionaries from which a "word" can be randomly chosen.  I did this to increase the intelligence of the guessing system without causing the randomly selected words to be too difficult or too great a scope.
 
 # Webhooks
 
