@@ -4,6 +4,12 @@ Be very cautious of plugin instance variables being modified and queried during 
 
 For this reason, I am looking into how I can serialize matcher processing for cases where it should be processed serially (like wordgame).
 
+# WordGame
+
+## Dictionaries
+
+There is a notion of "reference" dictionaries and "gameplay" dictionaries (terminology subject to change). All you need to know is that reference dictionaries provide words to be understood during guessing. Gameplay dicts do this as well, but also are the only dictionaries from which a "word" can be randomly chosen.
+
 # Webhooks
 
 Works with 
