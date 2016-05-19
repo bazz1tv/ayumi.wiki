@@ -4,6 +4,8 @@ Be very cautious of plugin instance variables being modified and queried during 
 
 For this reason, I am looking into how I can serialize matcher processing for cases where it should be processed serially (like wordgame).
 
+Conclusion: Due to the untimely reception of internet packets from various players to begin with, I decided to leave Ayumi's threaded nature intact. Us players of the game have already had so much fun, so this doesn't appear to be much a problem.
+
 # WordGame
 
 ## Dictionaries
